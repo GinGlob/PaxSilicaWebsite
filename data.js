@@ -1,0 +1,86 @@
+export const cardContents = {
+    overview: {
+        title: "What is this phenomenon, and where do we encounter it daily?",
+        subtopics: [
+            {
+                name: "Why is the city/province/tiny town of Tarlac suddenly became a/the center of a multi-billion dollar global tech pact called Pax silica?",
+                content: `The phrase "Pax Silica" combines two Latin words that literally translate to "Silicon Peace" or "Peace through Silicon," and refers to a U.S.-led international initiative launched in December 2025 to build secure, resilient supply chains for semiconductors, artificial intelligence (AI), and critical minerals. Pax Silica is a U.S.-led economic and supply-chain coalition launched in December 2025. It aims to strengthen cooperation among partner nations in securing semiconductors, artificial intelligence (AI) infrastructure, and critical minerals while reducing dependence on China. The term "silica" refers to silicon, which serves as the fundamental material used in producing microchips. Although people do not directly encounter a physical facility called "Pax Silica" in their everyday lives, they experience its intended impact through the silicon chips, AI technologies, and electronic devices supported by its supply chains. The Philippines joined the coalition in April 2026, with its participation focusing on the development of an approximately 1,620-hectare (4,000-acre) AI and industrial hub in New Clark City, Tarlac. We encounter pax silica everytime we scroll on Facebook and TikTok, when we watch television and when we read newspapers.`
+            },
+            {
+                name: "Why is this issue a critical concern for Philipine culture and media literacy today?",
+                content: "Pax Silica has emerged as a significant issue concerning Philippine culture, indigenous heritage, and media literacy. Beyond its economic and environmental implications, the controversy raises important questions about how Filipinos protect their cultural heritage and critically navigate complex public information. The proposed technology hub in New Clark City directly overlaps with the ancestral lands of Aeta communities in Capas, Tarlac. For the Aeta people, these lands are more than just properties or areas for development; they are living cultural landscapes that hold sacred burial grounds, vital watersheds, agricultural lands, and a deep sense of identity passed down through generations."
+            },
+            {
+                name: "What is the central argument or perspective your website will prove?",
+                content: "The central argument and perspective of this website is that Pax Silica represents a critical economic and geopolitical crossroads for the Philippines, offering a rare chance to upgrade its industrial base while carrying severe environmental and social risks. Rather than treating the 4,000-acre New Clark City hub merely as a foreign investment win, the site proves that its true value depends on whether the country can capture high-tech manufacturing capabilities and local jobs without sacrificing its water supply, power grid, and ancestral lands. By examining contract transparency, resource allocation, and energy demands, the platform demonstrates that Pax Silica will only succeed as a model for sustainable national development if strict regulatory safeguards and Filipino-led value capture are enforced from the start."
+            }
+        ]
+    },
+    socioback: {
+        subtopics: [
+            {
+                name: "What Lies Behind Pax Silica's Creation?",
+                content: "- Pax Silica emerged in December 2025 as a United States Department of State initiative intended to reduce dependence on Chinese supply chains for critical minerals, semiconductors, and artificial intelligence infrastructure. The Philippines joined the initiative on April 16, 2026. On the same day, the United States and the Philippines announced plans to establish a 4,000-acre Economic Security Zone in New Clark City, Tarlac, under the Luzon Economic Corridor. The proposed industrial hub aims to increase the production of resources needed for American supply chains, particularly nickel, copper, chromite, and cobalt. However, the initiative also raised concerns about the Philippines becoming increasingly involved in global competition for resources, technology, and economic influence (Hoang, 2026)."
+            },
+            {
+                name: "What historical, economic, or institutional factors created the conditions for this phenomenon?",
+                content: "-:Pax Silica developed because of the growing global competition for resources needed to support artificial intelligence, corporate profits, and military power. Economically, the Philippines became an important partner because of its abundant reserves of nickel, copper, chromite, and cobalt, which are essential to advanced technology and industrial production. Historically, the initiative also brings attention to the country's experience with American influence, particularly the former United States military base in Clark, which operated from 1903 to 1991. According to the article, connecting supply-chain security with national security raises concerns about the possible continuation of foreign influence over Philippine resources and economic priorities. Thus, while Pax Silica is presented as an economic partnership, critics view it as another form of American influence that may serve foreign strategic interests rather than the interests of local communities (Hoang, 2026)."
+            },
+            {
+                name: "How has this issue changed with the shift from traditional media (TV/radio) to digital and social media platforms?",
+                content: "- The discussion surrounding Pax Silica has become more visible and widespread through digital and social media platforms. Unlike traditional media, such as television, radio, and newspapers, which mainly provide information to the public, social media allows Filipinos to actively participate in discussions, express their opinions, and share information about the initiative. Its widespread attention can also be attributed to the empathy and concern of Filipino people toward their fellow Filipinos, particularly the indigenous communities whose ancestral lands, rights, and livelihoods may be affected by the proposed development. Through online posts, news reports, and digital campaigns, concerned citizens and environmental advocates have raised awareness and called for the reconsideration of Pax Silica. These platforms have helped amplify the voices of indigenous communities and encouraged more Filipinos to become aware of the possible effects of the initiative on the environment, national sovereignty, and local communities. As a result, public discussions and opposition have reached a wider audience, making social media an important platform for public awareness and collective action. However, people must also practice responsible media use by checking the accuracy and credibility of information before sharing it."
+            }
+        ]  
+    },
+    media: {
+        subtopics: [
+            {
+                name: "Can technological progress truly be considered meaningful if it does not go hand in hand with environmental sustainability and the welfare of communities?",
+                content: `The development of Pax Silica brings attention to the importance of balancing technological advancement with environmental responsibility. As the initiative aims to strengthen the Philippines' participation in the global technology industry, it also raises discussions about the resources needed to support its operations, particularly water and energy. These resources play an essential role in industrial development, making their proper management an important consideration. Technological progress should not only focus on innovation, investment, and economic growth but also promote the responsible use of natural resources and the protection of the environment for future generations. 
+
+                This issue also reflects the interests and values of environmental groups and communities that advocate for the conservation of natural resources. Their perspectives emphasize that development should consider the needs of people, the condition of the environment, and the long-term effects of industrial activities. It also highlights the shared responsibility of companies, government institutions, and other stakeholders in ensuring that technological projects contribute to sustainable development. Through cooperation, transparency, and public participation, communities can become part of important discussions and decisions concerning projects that may affect their surroundings and everyday lives. 
+
+                Moreover, media plays an important role in shaping how Filipinos understand Pax Silica and its possible implications. Through television news, online articles, social media posts, interviews, and visual presentations, information about the initiative reaches different audiences. The way information is presented influences which aspects receive public attention, such as economic opportunities, technological innovation, environmental sustainability, and community welfare. Visual materials and straightforward explanations also help audiences understand complex topics and connect them to real-life situations. 
+
+                In addition, different media platforms allow people to express their opinions, share information, and participate in public discussions. This creates opportunities for environmental advocates, local communities, and ordinary citizens to contribute their perspectives. As audiences encounter different viewpoints, they can develop a broader understanding of the relationship between technology and society. This makes media literacy important because people need to examine information carefully, recognize different perspectives, and form informed opinions.
+
+                Ultimately, Pax Silica reminds us that the future of technology is also connected to the future of the environment and the Filipino people. True progress involves more than building industries and developing advanced technologies. It also means creating opportunities that respect communities, protect natural resources, and support sustainable development. By understanding the different perspectives surrounding Pax Silica, Filipinos can become more aware and active participants in conversations about technological advancement and the country's future.`,
+            }
+        ]
+    },
+    criteval: {
+        
+        subtopics: [
+            {
+                name: "Critical Evaluation",
+                content: `The social psychological material costs of this extractive status quo and regional stagnation force ordinary Filipinos to absorb severe domestic environmental fallout while being trapped in low-wage extraction jobs, as foreign hubs capture the high-margin wealth of their natural resources. This material deprivation creates a profound psychological strain on the collective national psyche, reinforcing a post-colonial sense of dependency where Filipinos see themselves merely as suppliers of cheap labor and raw materials. Furthermore, lagging behind ASEAN peers like Vietnam, Malaysia, and Indonesia forces a continued systemic reliance on overseas Filipino worker (OFW) remittances. This structural stagnation inflicts a massive social and emotional toll on ordinary citizens, tearing families apart through forced economic migration and sending the nation's best talent abroad. Ultimately, by remaining stuck at the bottom of the global technological supply chain, ordinary Filipinos are deprived of the robust domestic industrialization required to fund better public goods and services, compounding feelings of political alienation, institutional distrust, and a lack of communal agency over their own economic future. 
+                
+                Pax Silica primarily benefits participating countries like the United States and the Philippines—along with tech investors, developers, and skilled workers—by building a more secure supply chain for semiconductors, AI infrastructure, and critical minerals away from China. However, how much of that upside actually reaches ordinary Filipinos and local communities remains a major debate. The Pax Silica initiative is operating in violation of Philippine environmental, constitutional, and indigenous rights laws, according to an analysis by Dr. Teodoro Mendoza Ph.D. The project advances without mandatory feasibility studies or Environmental Compliance Certificates under Presidential Decree No. 1586, while bypassing the Free, Prior and Informed Consent of Aeta communities in New Clark City. Furthermore, the initiative threatens regional rice farming and utilizes Executive Order No. 122 to open millions of hectares to fast-tracked foreign mining without congressional approval. For more details, visit the source website.
+                
+                Based on the Human Rights Watch report, the counter-narrative and resistance from the marginalized Aeta indigenous peoples and multigenerational farmers in Capas, Tarlac, center on a direct rejection of the government's top-down "Pax Silica" development, exposing it as an unjust exploitation that completely bypassed legally required public consultations and Free, Prior, and Informed Consent (FPIC). The affected communities are actively resisting coercive tactics, forced eviction, and lowball compensation offers of 300,000 pesos per hectare by challenging the legality of the land grab, asserting their internationally protected tenure rights to their ancestral domain, and organizing to fight court expropriation proceedings. Their ultimate pushback is driven by a defense of their livelihood and a deep cultural connection to the ecosystem, encapsulated by the farmers' unifying counter-narrative that "money is temporary; land is forever"—refusing to let their displacement be the price paid for foreign tech investments.`
+            }
+        ]
+    },
+    reflection: {
+       subtopics: [
+            {
+                name: "A. What actionable steps can everyday citizens, media consumers, or policymakers take to address or navigate this issue critically?",
+                content: `Everyone has a role in protecting the rights and culture of Indigenous Peoples. As citizens, we should educate ourselves about the Pax Silica project and understand its possible effects on the Ayta communities in Capas, Tarlac. Some actions we can take include:
+
+                • Share reliable information about the concerns of the Ayta people through social media and other platforms.
+                • Give importance to the experiences, opinions, and demands of the affected communities.
+                • Support the recognition and protection of Indigenous Peoples' rights to their ancestral domains.
+                • Encourage government agencies to provide clear information and conduct meaningful consultations with affected communities.
+                • Support projects that consider people's rights, cultural heritage, and environmental protection. `
+            },
+            {
+                name: "B. How can media literacy dismantle the harmful impacts of this cultural phenomenon?",
+                content: "Media literacy helps people understand the issue by looking at different sources of information and not just believing everything they see on social media. In the case of the Pax Silica project, it helps us understand both the benefits of development and the concerns of the Ayta people about their ancestral lands. It also helps us recognize the importance of listening to the voices of Indigenous communities. By being responsible media users, we can share correct information, avoid spreading fake news, and help raise awareness about their situation. Media literacy can help people become more aware and respectful of the rights and culture of Indigenous Peoples."
+            }, 
+            {
+                name: "C. What did your group learn about the complexities of Philippine Popular Culture through creating this project?",
+                content: "Through this project, our group learned that Philippine Popular Culture is not just about entertainment, trends, and social media. It also reflects the real-life issues and struggles of different communities in our country. The Pax Silica issue helped us understand that development can bring opportunities, but it can also affect the lives, culture, and ancestral lands of the Ayta people. We realized that progress is important, but we should also consider the rights and welfare of those who may be affected. We also learned the importance of media in spreading awareness. We should not easily believe everything we see online, but instead, check information and listen to different perspectives. We learned that true development should include everyone and should not leave any community and its culture behind."
+            }
+       ] 
+    }
+};
