@@ -285,6 +285,13 @@ footer hr {
     .references {
         margin: 1.5rem;
         padding: 20px;
+        overflow: hidden;
+    }
+    .references ol li {
+        padding-left: 15px;
+        padding-right: 5px;
+        overflow-wrap: break-word;
+        word-wrap: break-word;
     }
 }
 
