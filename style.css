@@ -279,6 +279,9 @@ footer hr {
     .card h3 {
         font-size: 1.15rem;
     }
+    #detailTitle {
+        font-size: 1.25rem;
+    }
 }
 
 
