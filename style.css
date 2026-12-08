@@ -282,6 +282,10 @@ footer hr {
     #detailTitle {
         font-size: 1.25rem;
     }
+    .references {
+        margin: 1.5rem;
+        padding: 20px;
+    }
 }
 
 
